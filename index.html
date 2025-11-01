@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahalakshmi G.R | Software Developer Engineer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --accent: #00ffff;
+  --bg-dark: #121212;
+  --card-bg: #1e1e1e;
+  --text-light: #f2f2f2;
+  --text-muted: #bbb;
+}
+
+/* Page size optimized for A4 */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-light);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+#resume {
+  width: 794px; /* exact A4 width in px at 96 DPI */
+  padding: 25px 35px;
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.25);
+  margin: 20px;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  padding: 25px 15px;
+  background: linear-gradient(135deg, #000, var(--accent));
+  border-radius: 10px;
+  position: relative;
+}
+
+.header h1 {
+  font-size: 2.2em;
+  margin: 0;
+  font-weight: 700;
+}
+
+.header h3 {
+  font-weight: 500;
+  font-size: 1.1em;
+  margin: 4px 0;
+  color: #e0ffff;
+}
+
+.header p {
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.download-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 8px 18px;
+  font-size: 0.9em;
+  background-color: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background-color: #00e0e0;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.contact a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+.contact i {
+  margin-right: 5px;
+}
+
+.section {
+  margin-top: 15px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #222;
+  page-break-inside: avoid;
+}
+
+.section h2 {
+  color: var(--accent);
+  font-size: 1.25em;
+  margin-bottom: 6px;
+  border-left: 4px solid var(--accent);
+  padding-left: 8px;
+  font-weight: 600;
+}
+
+p, li {
+  line-height: 1.5;
+  font-size: 0.93em;
+  color: #ddd;
+  margin: 3px 0;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.skill {
+  background: #000;
+  color: var(--accent);
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 0.83em;
+  border: 1px solid var(--accent);
+}
+
+ul {
+  padding-left: 20px;
+  margin: 5px 0;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+}
+
+.details-table td, .details-table th {
+  border: 1px solid #444;
+  padding: 6px 8px;
+  font-size: 0.9em;
+}
+
+.details-table th {
+  background: #111;
+  color: var(--accent);
+  text-align: left;
+}
+
+.details-table td {
+  background: #222;
+  color: #ddd;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8em;
+  color: #888;
+}
+
+/* Hide the download button in print or PDF */
+@media print {
+  .download-btn { display: none !important; }
+}
+</style>
+</head>
+
+<body>
+<div id="resume">
+  <div class="header">
+    <h1>Mahalakshmi G.R</h1>
+    <h3>Software Developer Engineer (Python & Django)</h3>
+    <p>SmartX Technologies, Bengaluru | 4+ Years Overall Experience</p>
+    <div class="contact">
+      <a href="mailto:maha94800@gmail.com"><i class="fas fa-envelope"></i> maha94800@gmail.com</a>
+      <a href="tel:+919353794603"><i class="fas fa-phone"></i> +91 93537 94603</a>
+    </div>
+    <button class="download-btn" onclick="downloadResume()"><i class="fas fa-download"></i> Download Resume</button>
+  </div>
+
+  <div class="section about">
+    <h2>About Me</h2>
+    <p>I’m <strong>Mahalakshmi G.R</strong>, a passionate Software Developer Engineer at SmartX Technologies, Bengaluru. I specialize in backend API development using <strong>Python, Django REST Framework, and FastAPI</strong>, focusing on model design, authentication, and integrations. I also served as <strong>Project Coordinator & Commentor</strong> for the Infosys Springboard Internship Program and contributed to <strong>HR recruitment</strong> through Naukri Resdex shortlisting.</p>
+  </div>
+
+  <div class="section skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-list">
+      <span class="skill">Python</span>
+      <span class="skill">Django REST</span>
+      <span class="skill">FastAPI</span>
+      <span class="skill">SQLAlchemy</span>
+      <span class="skill">Tortoise ORM</span>
+      <span class="skill">CodeIgniter</span>
+      <span class="skill">Laravel</span>
+      <span class="skill">Celery</span>
+      <span class="skill">RabbitMQ</span>
+      <span class="skill">Firebase Auth</span>
+      <span class="skill">Keycloak Auth</span>
+      <span class="skill">PostgreSQL</span>
+      <span class="skill">MongoDB</span>
+      <span class="skill">MySQL</span>
+      <span class="skill">AWS S3</span>
+      <span class="skill">AWS RDBMS</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+    </div>
+  </div>
+
+  <div class="section projects">
+    <h2>Projects Developed at SmartX Technologies</h2>
+    <ul>
+      <li><strong>AptPath:</strong> Backend APIs, Firebase & Keycloak Auth, model design, integrations.</li>
+      <li><strong>SmartOps:</strong> Git operations using Django REST Framework.</li>
+      <li><strong>ReelRoom:</strong> Encryption & decryption logic using Django REST Framework.</li>
+      <li><strong>Tea Withering Project:</strong> API development with FastAPI.</li>
+    </ul>
+  </div>
+
+  <div class="section projects">
+    <h2>Projects Coordinated & Commentored (Infosys Springboard)</h2>
+    <ul>
+      <li><strong>Sweetspot Delivery:</strong> Django REST — guided backend API design.</li>
+      <li><strong>Logistics Management System:</strong> Java Spring Boot coordination.</li>
+      <li><strong>AI-Powered Company Info Retrieval:</strong> Mentored AI/ML team.</li>
+      <li><strong>HealthHub Management:</strong> Java Spring Boot coordination.</li>
+      <li><strong>Multicloud File Storage:</strong> Java Spring Boot coordination.</li>
+      <li><strong>Rental Application:</strong> Java Spring Boot coordination.</li>
+      <li><strong>Grievance Management System:</strong> Django REST mentoring.</li>
+      <li><strong>Pet Rescue & Adoption:</strong> Django REST commentoring.</li>
+      <li><strong>Dog Breed Detection System:</strong> AI/ML project coordination.</li>
+    </ul>
+  </div>
+
+  <div class="section experience">
+    <h2>Career Journey</h2>
+    <p><strong>SmartX Technologies (Feb 2022 – Present):</strong> Backend API development, authentication integration, HR recruitment support, Infosys Springboard mentorship.</p>
+    <p><strong>Stepping Stone Software Solutions (2013 – 2014):</strong> Assistant Software Developer (JSP & academic projects).</p>
+    <p>Faculty Member in Bellari during BCA & MCA studies.</p>
+  </div>
+
+  <div class="section interests">
+    <h2>Personal Interests</h2>
+    <p>Watching TV, doing yoga, and empowering women to learn tech skills and achieve financial independence.</p>
+  </div>
+
+  <div class="section details">
+    <h2>Education & Personal Details</h2>
+    <table class="details-table">
+      <tr><th>Field</th><th>Details</th></tr>
+      <tr><td>Highest Education</td><td>M.C.A, Rao Bahadur Y Mahaballeshwarappa Engineering College, VTU | 71%</td></tr>
+      <tr><td>Nationality</td><td>Indian</td></tr>
+      <tr><td>Religion</td><td>Hindu</td></tr>
+      <tr><td>Gender</td><td>Female</td></tr>
+      <tr><td>State / District</td><td>Karnataka, Bellari</td></tr>
+      <tr><td>Disability</td><td>Yes (Vision Impelled)</td></tr>
+    </table>
+    <p style="margin-top:8px; font-size:0.93em; color:#ddd;">
+      Note: I am a person with a disability (Vision Impelled), but I possess the ability and determination to excel as a software developer. I consistently learn and evolve, as I believe my intellect is my greatest asset.
+    </p>
+  </div>
+
+  <footer>&copy; 2025 Mahalakshmi G.R | Built with ❤️ using HTML, CSS & Font Awesome</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script>
+function downloadResume() {
+  const element = document.getElementById('resume');
+  const downloadBtn = document.querySelector('.download-btn');
+  downloadBtn.style.display = 'none';
+  const opt = {
+    margin: 0,
+    filename: 'Mahalakshmi_G.R_Resume.pdf',
+    image: { type: 'jpeg', quality: 1 },
+    html2canvas: { scale: 3, useCORS: true },
+    jsPDF: { unit: 'pt', format: 'a4', orientation: 'portrait' }
+  };
+  html2pdf().set(opt).from(element).save().then(() => {
+    downloadBtn.style.display = 'inline-block';
+  });
+}
+</script>
+</body>
+</html>

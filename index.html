@@ -24,16 +24,32 @@ body {
   display: flex;
   justify-content: center;
 }
-
+/* A4 size strict control */
 #resume {
-  width: 794px; /* exact A4 width in px at 96 DPI */
-  padding: 25px 35px;
-  background: var(--card-bg);
-  border-radius: 12px;
-  box-shadow: 0 0 20px rgba(0, 255, 255, 0.25);
-  margin: 20px;
-  box-sizing: border-box;
+  width: 100%;
+  max-width: 795px; 
+  margin: 0 auto;
 }
+
+/* Prevent content from shifting during PDF render */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Avoid layout breaks on print */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #resume {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+}
+
 
 .header {
   text-align: center;
@@ -224,10 +240,10 @@ footer {
   </div>
 
   <div class="section projects">
-    <h2>Projects Developed at SmartX Technologies</h2>
+    <h2>Proājeāācts Developed at SmartX Technologies</h2>
     <ul>
       <li><strong>AptPath:</strong> Backend APIs, Firebase & Keycloak Auth, model design, integrations.</li>
-      <li><strong>SmartOps:</strong> Git operations using Django REST Framework.</li>
+      <li><strong>SmartāOps:</strong> Git operations using Django REST Framework.</li>
       <li><strong>ReelRoom:</strong> Encryption & decryption logic using Django REST Framework.</li>
       <li><strong>Tea Withering Project:</strong> API development with FastAPI.</li>
     </ul>
@@ -254,7 +270,20 @@ footer {
     <p><strong>Stepping Stone Software Solutions (2013 – 2014):</strong> Assistant Software Developer (JSP & academic projects).</p>
     <p>Faculty Member in Bellari during BCA & MCA studies.</p>
   </div>
-
+  <div class="section roles">
+  <h2>Roles & Responsibilities</h2>
+  <ul>
+    <li>Contributed to backend API development using Python, Django REST Framework, FastAPI, and Laravel.</li>
+    <li>Collaborated with Senior Software Developers and the Tech Lead to gather detailed API requirements.</li>
+    <li>Actively participated in discussions for designing database models and API structures before implementation.</li>
+    <li>Guided junior team members by resolving their queries, reviewing their code, and validating API outputs before senior review.</li>
+    <li>Supported the frontend team by providing assistance for API integration and debugging issues.</li>
+    <li>Debugged production issues and delivered quick, reliable fixes within tight timelines.</li>
+    <li>Commentored multiple Infosys Springboard projects, especially those built on Django REST Framework.</li>
+    <li>Supported the HR team by shortlisting resumes through Naukri Resdex.</li>
+    <li>Designed optimized models and ensured best practices in database structure and API workflows.</li>
+  </ul>
+</div>
   <div class="section interests">
     <h2>Personal Interests</h2>
     <p>Watching TV, doing yoga, and empowering women to learn tech skills and achieve financial independence.</p>
@@ -269,7 +298,7 @@ footer {
       <tr><td>Religion</td><td>Hindu</td></tr>
       <tr><td>Gender</td><td>Female</td></tr>
       <tr><td>State / District</td><td>Karnataka, Bellari</td></tr>
-      <tr><td>Disability</td><td>Yes (Vision Impelled)</td></tr>
+      <tr><td>Disability</td><td>Yes (Vision Impaired)</td></tr>
     </table>
     <p style="margin-top:8px; font-size:0.93em; color:#ddd;">
       Note: I am a person with a disability (Vision Impelled), but I possess the ability and determination to excel as a software developer. I consistently learn and evolve, as I believe my intellect is my greatest asset.
@@ -287,9 +316,9 @@ function downloadResume() {
   downloadBtn.style.display = 'none';
   const opt = {
     margin: 0,
-    filename: 'Mahalakshmi_G.R_Resume.pdf',
-    image: { type: 'jpeg', quality: 1 },
-    html2canvas: { scale: 3, useCORS: true },
+    filename: 'Mahalakshmi_G.R_Backend_Developer.pdf',
+    image: { type: 'jpeg', quality: 0.85 },
+    html2canvas: { scale: 2, useCORS: true, letterRendering: true },
     jsPDF: { unit: 'pt', format: 'a4', orientation: 'portrait' }
   };
   html2pdf().set(opt).from(element).save().then(() => {
